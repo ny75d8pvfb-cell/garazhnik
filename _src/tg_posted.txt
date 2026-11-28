@@ -66,3 +66,4 @@ stati/pechka-duet-holodnym.html
 stati/peregrev-dvigatelya.html
 stati/progrev-dvigatelya-zimoy.html
 stati/obsluzhivanie-vesta-largus.html
+stati/lada-niva-legend.html
