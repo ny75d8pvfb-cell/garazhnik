@@ -68,3 +68,4 @@ stati/progrev-dvigatelya-zimoy.html
 stati/obsluzhivanie-vesta-largus.html
 stati/lada-niva-legend.html
 stati/lada-niva-travel.html
+stati/lada-vesta.html
